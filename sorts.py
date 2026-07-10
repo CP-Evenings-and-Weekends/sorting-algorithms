@@ -16,3 +16,11 @@ def merge_sort(arr):
 
 def merge(left, right):
     pass
+
+
+# def find_smallest(number):
+#length of the list = 5
+# smallest number = [2]
+# look at all the numbers on the list
+# if the number is smaller than the smallest number, replace the smallest number with that number
+# return the smallest number
